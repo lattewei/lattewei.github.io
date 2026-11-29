@@ -37,7 +37,11 @@ window.EVENTS = [
     title: "Alan x Qovery x AWS: AI Health Hack 2",
     date: "2026-11-28",
     dateLabel: "Nov 28, 2026",
-    description: "On the waitlist.",
+    description: "Shipped ",
+    descriptionLink: {
+      text: "Smoll",
+      href: "https://github.com/forHumanz/Smoll",
+    },
     href: "https://luma.com/o1eopuwy",
     image:
       "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=82,width=128,height=128/uploads/yd/255aa2ad-3691-4826-8f29-dace4163d8cb.png",
